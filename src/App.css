@@ -1,0 +1,146 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #f7f9fc;
+  color: #2c3e50;
+  padding: 20px 0;
+}
+
+.main-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e1e4e8;
+}
+
+.page-header h1 {
+  font-size: 1.6rem;
+  color: #1a252f;
+}
+
+.page-header p {
+  font-size: 0.9rem;
+  color: #586069;
+  margin-top: 5px;
+}
+
+.card-box {
+  background: #ffffff;
+  border: 1px solid #e1e4e8;
+  border-radius: 6px;
+  padding: 18px;
+  margin-bottom: 18px;
+}
+
+.card-box h2 {
+  font-size: 1.05rem;
+  margin-bottom: 12px;
+  color: #24292e;
+  border-left: 3px solid #0366d6;
+  padding-left: 8px;
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+}
+
+.field-group label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #444d56;
+}
+
+.field-group input,
+.field-group select,
+textarea {
+  padding: 8px 10px;
+  border: 1px solid #d1d5da;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.field-row {
+  display: flex;
+  gap: 15px;
+}
+
+.field-row .field-group {
+  flex: 1;
+}
+
+textarea {
+  width: 100%;
+  resize: vertical;
+  font-family: inherit;
+}
+
+.action-btn {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  background-color: #0366d6;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.action-btn:hover {
+  background-color: #0255b3;
+}
+
+.action-btn:disabled {
+  background-color: #80b1e8;
+  cursor: not-allowed;
+}
+
+.status-text {
+  background-color: #f1f8ff;
+  border: 1px solid #c8e1ff;
+  padding: 8px 10px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  color: #0366d6;
+  margin-bottom: 10px;
+}
+
+.info-block {
+  background-color: #fafbfc;
+  border: 1px solid #e1e4e8;
+  padding: 10px;
+  border-radius: 4px;
+  margin-top: 8px;
+  font-size: 0.85rem;
+}
+
+.info-block ul,
+.info-block ol {
+  padding-left: 20px;
+  margin-top: 4px;
+}
+
+.response-box {
+  white-space: pre-wrap;
+  line-height: 1.7;
+  font-size: 0.95rem;
+  background-color: #fcfcfc;
+  padding: 12px;
+  border-radius: 4px;
+  border: 1px solid #e1e4e8;
+}
